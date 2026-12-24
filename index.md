@@ -66,11 +66,12 @@ project, a Car Rental System.
 
 ### Part 1: Online Bookstore
 
-![Online Bookstore](bookstore.png)
+<img width="1840" height="1520" alt="bookstore" src="https://github.com/user-attachments/assets/8ba2856a-4250-4460-9ea8-aec6f679ed76" />
 
 ### Part 2: Car Rental System
 
-![Car Rental System](car-rental.png)
+<img width="1840" height="1520" alt="car-rental" src="https://github.com/user-attachments/assets/12ac32f9-0ea2-4dab-aa52-9fb79d853815" />
+
 
 ### Actors and Use Case Descriptions
 
