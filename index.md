@@ -55,3 +55,23 @@ For our term project, we broke the work down into 5 main stages: requirements, d
 ### Term Project Gantt Chart
 
 ![Part 2 Gantt Chart](part2-gantt.png)
+
+---
+
+## Lab 3 - Use Case Diagrams
+
+In this lab, we identified the actors, use cases and
+relationships for an Online Bookstore and our term
+project, a Car Rental System.
+
+### Part 1: Online Bookstore
+
+![Online Bookstore](bookstore.png)
+
+### Part 2: Car Rental System
+
+![Car Rental System](car-rental.png)
+
+### Actors and Use Case Descriptions
+
+[View complete Lab 3 documentation](lab3.html)
